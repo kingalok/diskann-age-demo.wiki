@@ -1,5 +1,22 @@
 Welcome to the diskann-age-demo wiki!
 
+
+
+
+curl -o ~/.git-completion.bash https://raw.githubusercontent.com/git/git/master/contrib/completion/git-completion.bash
+
+
+# Enable Git autocompletion
+if [ -f ~/.git-completion.bash ]; then
+    . ~/.git-completion.bash
+fi
+
+touch ~/.bashrc
+echo "source ~/.git-completion.bash" >> ~/.bashrc
+source ~/.bashrc
+
+
+
 Relational (SQL)
 	•	PostgreSQL — Extensions: pgvector (ANN: HNSW/IVF; DiskANN in some builds), AGE (graph).
 	•	Oracle Database 23ai — Built-in: AI Vector Search (native vector type & index).
