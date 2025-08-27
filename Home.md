@@ -1,5 +1,9 @@
 Welcome to the diskann-age-demo wiki!
 
+# Source the ~/.bashrc file if it exists
+if [ -f ~/.bashrc ]; then
+    . ~/.bashrc
+fi
 
 
 
